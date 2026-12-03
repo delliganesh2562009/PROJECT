@@ -15,6 +15,11 @@ body > * {
 body.ready > * {
   visibility: visible;
 }
+#notFoundMessage {
+  text-align: center;
+  margin: 40px 20px;
+  color: #333;
+}
 #image {
   display: block;
   margin: 0 auto;
