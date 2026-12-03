@@ -8,7 +8,7 @@ if (name) {
     if (trimmedName!=="Thrisha") {
     document.body.className = "";
     document.body.innerHTML = '<h1 id="notFoundMessage">404 - Please enter your appropriate name without initials or spaces, with the first letter capitalized</h1>';
-    
+    document.body.style.backgroundColor = "black";
   }
       else if(trimmedName==="Thrisha"){
 
