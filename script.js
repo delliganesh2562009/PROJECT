@@ -6,7 +6,10 @@ if (name) {
 
   if (trimmedName) {
     if (trimmedName!=="Thrisha") {
-      document.write("404 This page expects you to enter your appropriate name without initial,spaces and with the first letter capitalized");}
+    document.body.className = "";
+    document.body.innerHTML = '<h1 id="notFoundMessage">404 - Please enter your appropriate name without initials or spaces, with the first letter capitalized</h1>';
+    document.body.style.backgroundColor = "white";
+  }
       else if(trimmedName==="Thrisha"){
 
     document.body.style.backgroundColor = "rgb(225, 155, 167)";
