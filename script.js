@@ -14,7 +14,7 @@ if (name) {
     alert(`Hello, ${trimmedName}!`);
     document.getElementById("greetings").textContent = `Welcome my dear, ${trimmedName}!`;
     document.getElementById("nameGreeting").textContent = `Hi ${trimmedName}! I am your husbii Delliganesh `;
-    document.getElementById("image").src = "C:\\Users\\delli\\OneDrive\\Pictures\\@Ammu PG .jpeg";
+    document.getElementById("image").src = "images/profile.jpeg";
     document.getElementById("loveMessage").textContent = "Do you Love me?";
     document.getElementById("greetButton").style.display = "block";
 
@@ -24,7 +24,7 @@ if (name) {
       const distanceX = Math.max(rect.left - event.clientX, 0, event.clientX - rect.right);
       const distanceY = Math.max(rect.top - event.clientY, 0, event.clientY - rect.bottom);
 
-      if (Math.hypot(distanceX, distanceY) <= 80) {
+      if (Math.hypot(distanceX, distanceY) <= 2) {
         const maxLeft = Math.max(0, window.innerWidth - rect.width);
         const maxTop = Math.max(0, window.innerHeight - rect.height);
         let left = 0;
